@@ -42287,6 +42287,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "optlzpojg",
+      "chId": "CH2627-927",
+      "ftp": "FTP_30112026_l",
+      "client": "Bheem Singh Bhandari_National Centre for Cell Science, Pune _927",
+      "task": "oligodt RNA Seq",
+      "samples": "12",
+      "owner": "Hetvi Suchak",
+      "status": "Data Ready",
+      "type": "New",
+      "recvd": "2026-10-29",
+      "due": "2026-12-12",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1796012046780,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
