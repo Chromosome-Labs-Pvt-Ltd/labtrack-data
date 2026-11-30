@@ -41914,6 +41914,32 @@
           "labId": "C1G"
         }
       ]
+    },
+    {
+      "id": "nwrbu4thp",
+      "chId": "CH2627_1006",
+      "ftp": "FTP_30112026_A",
+      "client": "Dr Simmi Tomar_, Biomix _1006",
+      "task": "WGS",
+      "samples": "29",
+      "owner": "Hitesh Tikariha",
+      "status": "Data Ready",
+      "type": "New",
+      "recvd": "2026-11-03",
+      "due": "2026-12-18",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1796010746982,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
