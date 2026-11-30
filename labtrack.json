@@ -42261,6 +42261,32 @@
           "labId": "29"
         }
       ]
+    },
+    {
+      "id": "6d3idkpei",
+      "chId": "CH2627-944-S1",
+      "ftp": "FTP_30112026_J",
+      "client": "Dibyendu kamilya_IIT KGP (Nalgen)_CH2627-944",
+      "task": "WGS",
+      "samples": "1",
+      "owner": "Hetvi Suchak",
+      "status": "Data Ready",
+      "type": "Secondary",
+      "recvd": "2026-09-28",
+      "due": "2026-12-12",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": "CH2627-944",
+      "created": 1796011546536,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
