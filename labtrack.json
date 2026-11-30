@@ -43151,7 +43151,8 @@
       "role": "Analyst",
       "alerts": true,
       "role_type": "member",
-      "color": "#29b6f6"
+      "color": "#29b6f6",
+      "left": true
     },
     {
       "id": "t7",
