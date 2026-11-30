@@ -42618,32 +42618,6 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
-    },
-    {
-      "id": "rghhwn2mh",
-      "chId": "CH2627-972",
-      "ftp": "FTP_30112026_O",
-      "client": "CH2627-972 Dr Dipshikha Chakravorty (Abhishek Biswas)_IISC (WTS)",
-      "task": "WTS",
-      "samples": "2",
-      "owner": "Hitesh Tikariha",
-      "status": "Data Awaited",
-      "type": "New",
-      "recvd": "2026-11-27",
-      "due": "2026-12-17",
-      "seqRun": "",
-      "seqDate": "",
-      "gsheet": "",
-      "dataGb": 0,
-      "notes": "",
-      "parentChId": null,
-      "created": 1796016114624,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null
     }
   ],
   "workplan": [
