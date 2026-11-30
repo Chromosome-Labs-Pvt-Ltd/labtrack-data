@@ -40967,11 +40967,11 @@
     {
       "id": "4zogl7z7o",
       "chId": "CH2627-758",
-      "ftp": "FTP_05112026_F",
+      "ftp": "FTP_05112026_F, FTP_30112026_B",
       "client": "Prof. Piyush Pandey_Assam university_758",
       "task": "Metatranscriptomics",
       "samples": "7",
-      "owner": "Anushri Satam",
+      "owner": "Hitesh Tikariha",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-09-16",
@@ -40983,12 +40983,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1793944083084,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": "2026-11-07T07:46:26.954Z",
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "16/06/2026",
@@ -41067,7 +41061,13 @@
           "client": "Prof. Piyush Pandey_Assam university",
           "labId": "D60E12 Metatranscriptome"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": "2026-11-07T07:46:26.954Z",
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "dm4gdl744",
