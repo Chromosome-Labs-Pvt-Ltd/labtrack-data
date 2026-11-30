@@ -24667,7 +24667,9 @@
       "notes": "",
       "created": 321000,
       "sampleSheet": [],
-      "subAnalyses": []
+      "subAnalyses": [],
+      "teamStatus": "Report Ready",
+      "reportAt": "2026-11-30T10:30:29.792Z"
     },
     {
       "id": "p0323",
@@ -24772,7 +24774,9 @@
       "notes": "",
       "created": 325000,
       "sampleSheet": [],
-      "subAnalyses": []
+      "subAnalyses": [],
+      "teamStatus": "Report Ready",
+      "reportAt": "2026-11-30T10:30:28.124Z"
     },
     {
       "id": "p0327",
@@ -24792,7 +24796,9 @@
       "notes": "",
       "created": 326000,
       "sampleSheet": [],
-      "subAnalyses": []
+      "subAnalyses": [],
+      "teamStatus": "Report Ready",
+      "reportAt": "2026-11-30T10:30:32.229Z"
     },
     {
       "id": "p0328",
@@ -25301,7 +25307,9 @@
           "sampleName": "8"
         }
       ],
-      "subAnalyses": []
+      "subAnalyses": [],
+      "teamStatus": "Report Ready",
+      "reportAt": "2026-11-30T10:30:35.204Z"
     },
     {
       "id": "p0334",
@@ -25457,7 +25465,9 @@
         }
       ],
       "subAnalyses": [],
-      "dataGb": 2.47
+      "dataGb": 2.47,
+      "teamStatus": "Report Ready",
+      "reportAt": "2026-11-30T10:30:37.268Z"
     },
     {
       "id": "p0337",
@@ -25646,7 +25656,9 @@
         }
       ],
       "subAnalyses": [],
-      "dataGb": 0.8
+      "dataGb": 0.8,
+      "teamStatus": "Report Ready",
+      "reportAt": "2026-11-30T10:30:39.612Z"
     },
     {
       "id": "p0340",
