@@ -42308,7 +42308,7 @@
       "task": "oligodt RNA Seq",
       "samples": "12",
       "owner": "Sheetal Vishwakarma",
-      "status": "Data Ready",
+      "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-29",
       "due": "2026-12-12",
