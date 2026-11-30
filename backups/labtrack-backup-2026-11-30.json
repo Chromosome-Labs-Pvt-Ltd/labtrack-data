@@ -24667,9 +24667,7 @@
       "notes": "",
       "created": 321000,
       "sampleSheet": [],
-      "subAnalyses": [],
-      "teamStatus": "Report Ready",
-      "reportAt": "2026-11-30T10:30:29.792Z"
+      "subAnalyses": []
     },
     {
       "id": "p0323",
@@ -24774,9 +24772,7 @@
       "notes": "",
       "created": 325000,
       "sampleSheet": [],
-      "subAnalyses": [],
-      "teamStatus": "Report Ready",
-      "reportAt": "2026-11-30T10:30:28.124Z"
+      "subAnalyses": []
     },
     {
       "id": "p0327",
@@ -24796,9 +24792,7 @@
       "notes": "",
       "created": 326000,
       "sampleSheet": [],
-      "subAnalyses": [],
-      "teamStatus": "Report Ready",
-      "reportAt": "2026-11-30T10:30:32.229Z"
+      "subAnalyses": []
     },
     {
       "id": "p0328",
@@ -25307,9 +25301,7 @@
           "sampleName": "8"
         }
       ],
-      "subAnalyses": [],
-      "teamStatus": "Report Ready",
-      "reportAt": "2026-11-30T10:30:35.204Z"
+      "subAnalyses": []
     },
     {
       "id": "p0334",
@@ -25465,9 +25457,7 @@
         }
       ],
       "subAnalyses": [],
-      "dataGb": 2.47,
-      "teamStatus": "Report Ready",
-      "reportAt": "2026-11-30T10:30:37.268Z"
+      "dataGb": 2.47
     },
     {
       "id": "p0337",
@@ -25656,9 +25646,7 @@
         }
       ],
       "subAnalyses": [],
-      "dataGb": 0.8,
-      "teamStatus": "Report Ready",
-      "reportAt": "2026-11-30T10:30:39.612Z"
+      "dataGb": 0.8
     },
     {
       "id": "p0340",
@@ -33102,9 +33090,9 @@
       "parentChId": null,
       "created": 1784523329153,
       "subAnalyses": [],
-      "teamStatus": "Report Ready",
+      "teamStatus": "Not Started",
       "startedAt": null,
-      "reportAt": "2026-11-30T10:31:53.433Z",
+      "reportAt": null,
       "holdDays": 0.038289803240740744,
       "holdStart": null,
       "sampleSheet": [
@@ -34554,9 +34542,9 @@
       "parentChId": null,
       "created": 1785324011348,
       "subAnalyses": [],
-      "teamStatus": "Report Ready",
+      "teamStatus": "Started",
       "startedAt": "2026-08-03T08:41:05.038Z",
-      "reportAt": "2026-11-30T10:29:54.457Z",
+      "reportAt": null,
       "holdDays": 0,
       "holdStart": null,
       "sampleSheet": [
@@ -35139,9 +35127,9 @@
       "parentChId": null,
       "created": 1785758869743,
       "subAnalyses": [],
-      "teamStatus": "Started",
-      "startedAt": "2026-11-30T10:29:32.628Z",
-      "reportAt": null,
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": "2026-10-14T11:06:06.661Z",
       "holdDays": 41.967226689814815,
       "holdStart": null
     },
@@ -35960,9 +35948,9 @@
       "parentChId": null,
       "created": 1786337086652,
       "subAnalyses": [],
-      "teamStatus": "Report Ready",
+      "teamStatus": "Started",
       "startedAt": "2026-09-07T03:56:08.661Z",
-      "reportAt": "2026-11-30T10:29:51.480Z",
+      "reportAt": null,
       "holdDays": 0,
       "holdStart": null,
       "sampleSheet": [
@@ -36539,9 +36527,9 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Report Ready",
+      "teamStatus": "Not Started",
       "startedAt": null,
-      "reportAt": "2026-11-30T10:29:38.111Z",
+      "reportAt": null,
       "holdDays": 0,
       "holdStart": null
     },
@@ -38677,8 +38665,8 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Started",
-      "startedAt": "2026-11-30T10:29:27.692Z",
+      "teamStatus": "Not Started",
+      "startedAt": null,
       "reportAt": null,
       "holdDays": 2.7856944791666667,
       "holdStart": null
@@ -39723,9 +39711,9 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Report Ready",
+      "teamStatus": "Not Started",
       "startedAt": null,
-      "reportAt": "2026-11-30T10:29:23.552Z",
+      "reportAt": null,
       "holdDays": 0,
       "holdStart": null
     },
@@ -41195,8 +41183,8 @@
       "parentChId": null,
       "created": 1793947948852,
       "subAnalyses": [],
-      "teamStatus": "Started",
-      "startedAt": "2026-11-30T10:35:36.458Z",
+      "teamStatus": "Not Started",
+      "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
@@ -42308,7 +42296,7 @@
       "task": "oligodt RNA Seq",
       "samples": "12",
       "owner": "Sheetal Vishwakarma",
-      "status": "Assigned",
+      "status": "Data Ready",
       "type": "New",
       "recvd": "2026-10-29",
       "due": "2026-12-12",
@@ -42624,32 +42612,6 @@
           "labId": "BC24"
         }
       ],
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null
-    },
-    {
-      "id": "rghhwn2mh",
-      "chId": "CH2627-972",
-      "ftp": "FTP_30112026_O",
-      "client": "CH2627-972 Dr Dipshikha Chakravorty (Abhishek Biswas)_IISC (WTS)",
-      "task": "WTS",
-      "samples": "2",
-      "owner": "Hitesh Tikariha",
-      "status": "Data Awaited",
-      "type": "New",
-      "recvd": "2026-11-27",
-      "due": "2026-12-17",
-      "seqRun": "",
-      "seqDate": "",
-      "gsheet": "",
-      "dataGb": 0,
-      "notes": "",
-      "parentChId": null,
-      "created": 1796016114624,
       "subAnalyses": [],
       "teamStatus": "Not Started",
       "startedAt": null,
@@ -43151,8 +43113,7 @@
       "role": "Analyst",
       "alerts": true,
       "role_type": "member",
-      "color": "#29b6f6",
-      "left": true
+      "color": "#29b6f6"
     },
     {
       "id": "t7",
@@ -43204,6 +43165,12 @@
       "name": "Bhavesh Ganesh Tiwarekar",
       "role_type": "admin",
       "dispRole": "Analyst"
+    },
+    {
+      "id": "u6",
+      "name": "Dipti Aniket Gulumbe",
+      "role_type": "member",
+      "dispRole": "Junior Analyst"
     },
     {
       "id": "u7",
