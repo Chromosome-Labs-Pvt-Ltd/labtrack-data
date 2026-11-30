@@ -42472,7 +42472,152 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04628",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BH2"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04629",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BH4"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04630",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BH18"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04631",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BH11"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04632",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BR7"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04633",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BR13"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04634",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BR15"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04635",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BR16"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04636",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BR22"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04637",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BC9"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04638",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BC12"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04639",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BC23"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04640",
+          "exploratory": "",
+          "sampleType": "Fermented Batter",
+          "species": "Fermented batter (10-15ml)",
+          "source": "",
+          "service": "Shotgun",
+          "client": "Dr. Aparna Shankar _CoEM",
+          "labId": "BC24"
+        }
+      ]
     }
   ],
   "workplan": [
