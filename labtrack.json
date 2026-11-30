@@ -40877,11 +40877,11 @@
       "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur_921",
       "task": "Bacterial RNA seq",
       "samples": "6",
-      "owner": "Anushri Satam",
+      "owner": "Hitesh Tikariha",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-01",
-      "due": "2026-11-19",
+      "due": "2026-12-12",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -40889,12 +40889,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1793943819831,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": "2026-11-16T11:56:16.158Z",
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "01-10-2026",
@@ -40962,7 +40956,13 @@
           "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur (Sakshi)",
           "labId": "Del vapBC40 NEW 3"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": "2026-11-16T11:56:16.158Z",
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "4zogl7z7o",
