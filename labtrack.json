@@ -42656,6 +42656,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "1hzqimtks",
+      "chId": "CH2526-591-S1",
+      "ftp": "",
+      "client": "Dr. Pranab Jyoti Das_ICAR PIG",
+      "task": "WGS (ONT)",
+      "samples": "1",
+      "owner": "Bhavesh Ganesh Tiwarekar",
+      "status": "Assigned",
+      "type": "Secondary",
+      "recvd": "2026-11-30",
+      "due": "2026-12-15",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": "CH2526-591",
+      "created": 1796036717936,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
