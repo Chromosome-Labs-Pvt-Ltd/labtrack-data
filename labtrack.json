@@ -39301,7 +39301,7 @@
       "task": "Shotgun",
       "samples": "36",
       "owner": "Sheetal Vishwakarma",
-      "status": "Completed",
+      "status": "Assigned",
       "type": "New",
       "recvd": "2026-08-24",
       "due": "2026-10-27",
@@ -39711,9 +39711,9 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Not Started",
+      "teamStatus": "Report Ready",
       "startedAt": null,
-      "reportAt": null,
+      "reportAt": "2026-11-30T10:29:23.552Z",
       "holdDays": 0,
       "holdStart": null
     },
