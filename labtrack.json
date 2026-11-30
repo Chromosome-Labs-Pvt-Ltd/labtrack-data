@@ -40891,70 +40891,70 @@
       "created": 1793943819831,
       "sampleSheet": [
         {
-          "date": "01-10-2026",
-          "sampleId": "CL/2026/03968",
+          "date": "04-09-2026",
+          "sampleId": "CL/2026/03578",
           "exploratory": "",
-          "sampleType": "RNA'",
+          "sampleType": "RNA",
           "species": "Bacteria",
           "source": "Mycobacterium tuberculosis",
           "service": "WTS",
-          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur (Sakshi)",
-          "labId": "Wild type NEW 1"
+          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur",
+          "labId": "Wild type Sample B1 (Back-up sample)"
         },
         {
-          "date": "01-10-2026",
-          "sampleId": "CL/2026/03969",
+          "date": "04-09-2026",
+          "sampleId": "CL/2026/03579",
           "exploratory": "",
-          "sampleType": "RNA'",
+          "sampleType": "RNA",
           "species": "Bacteria",
           "source": "Mycobacterium tuberculosis",
           "service": "WTS",
-          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur (Sakshi)",
-          "labId": "Wild type NEW 2"
+          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur",
+          "labId": "Wild type Sample B2 (Back-up sample)"
         },
         {
-          "date": "01-10-2026",
-          "sampleId": "CL/2026/03970",
+          "date": "04-09-2026",
+          "sampleId": "CL/2026/03580",
           "exploratory": "",
-          "sampleType": "RNA'",
+          "sampleType": "RNA",
           "species": "Bacteria",
           "source": "Mycobacterium tuberculosis",
           "service": "WTS",
-          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur (Sakshi)",
-          "labId": "Wild type NEW 3"
+          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur",
+          "labId": "Wild type Sample B3 (Back-up sample)"
         },
         {
-          "date": "01-10-2026",
-          "sampleId": "CL/2026/03971",
+          "date": "04-09-2026",
+          "sampleId": "CL/2026/03584",
           "exploratory": "",
-          "sampleType": "RNA'",
+          "sampleType": "RNA",
           "species": "Bacteria",
           "source": "Mycobacterium tuberculosis",
           "service": "WTS",
-          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur (Sakshi)",
-          "labId": "Del vapBC40 NEW 1"
+          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur",
+          "labId": "Del vapBC40 Sample B1 (Back-up sample)"
         },
         {
-          "date": "01-10-2026",
-          "sampleId": "CL/2026/03972",
+          "date": "04-09-2026",
+          "sampleId": "CL/2026/03585",
           "exploratory": "",
-          "sampleType": "RNA'",
+          "sampleType": "RNA",
           "species": "Bacteria",
           "source": "Mycobacterium tuberculosis",
           "service": "WTS",
-          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur (Sakshi)",
-          "labId": "Del vapBC40 NEW 2"
+          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur",
+          "labId": "Del vapBC40 Sample B2 (Back-up sample)"
         },
         {
-          "date": "05-10-2026",
-          "sampleId": "CL/2026/03973",
+          "date": "04-09-2026",
+          "sampleId": "CL/2026/03586",
           "exploratory": "",
-          "sampleType": "RNA'",
+          "sampleType": "RNA",
           "species": "Bacteria",
           "source": "Mycobacterium tuberculosis",
           "service": "WTS",
-          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur (Sakshi)",
-          "labId": "Del vapBC40 NEW 3"
+          "client": "Dr. Saravanan Matheshwaran_BSBE IIT Kanpur",
+          "labId": "Del vapBC40 Sample B3 (Back-up sample)"
         }
       ],
       "subAnalyses": [],
