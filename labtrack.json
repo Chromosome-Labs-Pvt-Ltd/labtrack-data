@@ -40885,7 +40885,7 @@
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
-      "dataGb": 0,
+      "dataGb": 13,
       "notes": "",
       "parentChId": null,
       "created": 1793943819831,
@@ -42272,7 +42272,7 @@
       "owner": "Hetvi Suchak",
       "status": "Data Ready",
       "type": "Secondary",
-      "recvd": "2026-10-12",
+      "recvd": "2026-09-28",
       "due": "2026-12-12",
       "seqRun": "",
       "seqDate": "",
@@ -42281,19 +42281,6 @@
       "notes": "",
       "parentChId": "CH2627-944",
       "created": 1796011546536,
-      "sampleSheet": [
-        {
-          "date": "12-10-2026",
-          "sampleId": "CL/2026/04000",
-          "exploratory": "",
-          "sampleType": "culture plate",
-          "species": "Unknown",
-          "source": "Unknown",
-          "service": "ONT WGS 16S",
-          "client": "Dibyendu kamilya_IIT KGP (Nalgen)",
-          "labId": "F2"
-        }
-      ],
       "subAnalyses": [],
       "teamStatus": "Not Started",
       "startedAt": null,
