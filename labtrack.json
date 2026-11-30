@@ -42447,6 +42447,32 @@
           "labId": "G4/NE/P4"
         }
       ]
+    },
+    {
+      "id": "0kzj4rgk8",
+      "chId": "CH2627-1005",
+      "ftp": "FTP_30112026_M",
+      "client": "Dr. Karthika S _CoEM_1005",
+      "task": "Shotgun",
+      "samples": "13",
+      "owner": "Srushti Naik",
+      "status": "Data Ready",
+      "type": "New",
+      "recvd": "2026-11-30",
+      "due": "",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1796012729765,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
