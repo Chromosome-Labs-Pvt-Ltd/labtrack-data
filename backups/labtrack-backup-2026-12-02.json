@@ -41289,7 +41289,7 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Started",
+      "teamStatus": "Not Started",
       "startedAt": "2026-11-12T12:25:35.027Z",
       "reportAt": null,
       "holdDays": 0,
@@ -42475,7 +42475,7 @@
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
-      "dataGb": 0,
+      "dataGb": 39,
       "notes": "",
       "parentChId": null,
       "created": 1796012729765,
