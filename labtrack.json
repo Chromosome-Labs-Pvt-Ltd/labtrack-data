@@ -41596,7 +41596,7 @@
       "task": "oligodt RNA Seq",
       "samples": "3",
       "owner": "Srushti Naik",
-      "status": "Data Ready",
+      "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-07",
       "due": "2026-12-08",
