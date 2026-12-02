@@ -42682,6 +42682,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "a7r8u6sj0",
+      "chId": "CH2627-1052",
+      "ftp": "",
+      "client": "Zytex Biotech",
+      "task": "WGS",
+      "samples": "4",
+      "owner": "Hetvi Suchak",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-12-01",
+      "due": "2027-02-28",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1796189778929,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
