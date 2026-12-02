@@ -41436,7 +41436,7 @@
       "task": "oligodt RNA Seq",
       "samples": "12",
       "owner": "Hetvi Suchak",
-      "status": "Data Ready",
+      "status": "Assigned",
       "type": "New",
       "recvd": "2026-09-07",
       "due": "2026-12-06",
