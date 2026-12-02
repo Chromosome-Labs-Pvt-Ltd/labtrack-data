@@ -42294,8 +42294,8 @@
       "parentChId": "CH2627-944",
       "created": 1796011546536,
       "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
+      "teamStatus": "Started",
+      "startedAt": "2026-12-02T09:13:58.749Z",
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
