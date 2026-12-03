@@ -41852,7 +41852,7 @@
     {
       "id": "tmse8i0m7",
       "chId": "CH2627-981",
-      "ftp": "FTP_23112026_M",
+      "ftp": "FTP_03122026_M",
       "client": "Dr Sadaf Khan _AMU._981",
       "task": "WGS",
       "samples": "1",
@@ -41860,7 +41860,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-28",
-      "due": "2026-12-12",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41868,12 +41868,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795432705656,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "28-10-2026",
@@ -41886,7 +41880,13 @@
           "client": "Dr Sadaf Khan _AMU.",
           "labId": "Xtns"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "8i46l47ko",
