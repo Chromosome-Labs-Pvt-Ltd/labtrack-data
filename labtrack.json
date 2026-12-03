@@ -41774,7 +41774,7 @@
     {
       "id": "mruv9bdeu",
       "chId": "CH2627-932-S1",
-      "ftp": "FTP_23112026_I",
+      "ftp": "FTP_03122026_I",
       "client": "Jaasmitha Popuri_SRM University-AP",
       "task": "WGS Phage",
       "samples": "1",
@@ -41782,7 +41782,7 @@
       "status": "Assigned",
       "type": "Secondary",
       "recvd": "2026-10-16",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41790,12 +41790,6 @@
       "notes": "",
       "parentChId": "CH2627-932",
       "created": 1795432265799,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "16-10-2026",
@@ -41808,7 +41802,13 @@
           "client": "Jaasmitha Popuri_SRM University-AP",
           "labId": "vB_Ab_P"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "7drglhsb3",
