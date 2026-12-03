@@ -38315,15 +38315,15 @@
     {
       "id": "ln178xrzv",
       "chId": "CH2627-845",
-      "ftp": "FTP_23092026_D",
+      "ftp": "FTP_03122026_AA",
       "client": "Bipin Kumar Sharma, Tripura University (Nalgen)",
-      "task": "18S",
+      "task": "ITS",
       "samples": "1",
       "owner": "Hitesh Tikariha",
-      "status": "On Hold",
+      "status": "Data Ready",
       "type": "New",
       "recvd": "2026-07-27",
-      "due": "2026-09-30",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -38331,12 +38331,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1790152896435,
-      "subAnalyses": [],
-      "teamStatus": "Started",
-      "startedAt": "2026-09-29T11:56:09.589Z",
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": "2026-10-06T07:35:05.013Z",
       "sampleSheet": [
         {
           "date": "27/07/2026",
@@ -38349,7 +38343,13 @@
           "client": "Bipin Kumar Sharma_Tripura University\t(Nalgen)",
           "labId": "BKS/P"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Started",
+      "startedAt": "2026-09-29T11:56:09.589Z",
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": "2026-10-06T07:35:05.013Z"
     },
     {
       "id": "i74zcmy67",
