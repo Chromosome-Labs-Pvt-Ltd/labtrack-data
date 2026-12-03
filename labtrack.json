@@ -41591,15 +41591,15 @@
     {
       "id": "7fn4bj0ye",
       "chId": "CH2627-969",
-      "ftp": "FTP_23112026_C",
+      "ftp": "FTP_03122026_C",
       "client": "Prof. Syamantak Majumder_BITS Pilani_969",
       "task": "oligodt RNA Seq",
       "samples": "3",
-      "owner": "Srushti Naik",
+      "owner": "Hitesh Tikariha",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-07",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41607,12 +41607,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795431241817,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": "2026-11-23T12:13:46.721Z",
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "07-10-2026",
@@ -41647,7 +41641,13 @@
           "client": "Prof. Syamantak Majumder_BITS",
           "labId": "TGF+si 1"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": "2026-11-23T12:13:46.721Z",
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "p2vyw82h7",
