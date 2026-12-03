@@ -41435,11 +41435,11 @@
       "client": "Dr Nisha N Kannan_IIISER Thiruvananthapuram_923",
       "task": "oligodt RNA Seq",
       "samples": "12",
-      "owner": "Hetvi Suchak",
+      "owner": "Hitesh Tikariha",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-09-07",
-      "due": "2026-12-06",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41447,12 +41447,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795430692617,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "07-09-2026",
@@ -41586,7 +41580,13 @@
           "client": "Dr Nisha N Kannan_IIISER Thiruvananthapuram",
           "labId": "12. w1118 ZT14 BR3"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "7fn4bj0ye",
