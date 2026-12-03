@@ -41891,7 +41891,7 @@
     {
       "id": "8i46l47ko",
       "chId": "CH2627-1009",
-      "ftp": "FTP_23112026_O",
+      "ftp": "FTP_03122026_O",
       "client": "Dr. Avishek Banik_Nalgen Bio _1009",
       "task": "Shotgun",
       "samples": "1",
@@ -41907,12 +41907,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795432864180,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "12-11-2026",
@@ -41925,7 +41919,13 @@
           "client": "Dr. Avishek Banik_Nalgen Bio",
           "labId": "C1G"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "nwrbu4thp",
