@@ -41209,7 +41209,7 @@
       "task": "Bacterial RNA seq",
       "samples": "6",
       "owner": "Anushri Satam",
-      "status": "On Hold",
+      "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-01",
       "due": "2026-11-19",
@@ -41293,7 +41293,7 @@
       "startedAt": "2026-11-12T12:25:35.027Z",
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": "2026-12-03T07:27:40.805Z"
+      "holdStart": null
     },
     {
       "id": "rmrgfkqny",
