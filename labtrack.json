@@ -41813,7 +41813,7 @@
     {
       "id": "7drglhsb3",
       "chId": "CH2627-978",
-      "ftp": "FTP_23112026_K",
+      "ftp": "FTP_03122026_K",
       "client": "Ayushi Singh_University of Delhi South Campus _978",
       "task": "WGS",
       "samples": "1",
@@ -41821,7 +41821,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-19",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41829,12 +41829,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795432455489,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "19-10-2026",
@@ -41847,7 +41841,13 @@
           "client": "Ayushi Singh_University of Delhi South Campus",
           "labId": "A1"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "tmse8i0m7",
