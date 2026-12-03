@@ -32257,9 +32257,9 @@
       "parentChId": null,
       "created": 1783313087618,
       "subAnalyses": [],
-      "teamStatus": "Not Started",
+      "teamStatus": "Report Ready",
       "startedAt": null,
-      "reportAt": null,
+      "reportAt": "2026-12-03T06:15:31.632Z",
       "holdDays": 0,
       "holdStart": null,
       "sampleSheet": [
@@ -32614,9 +32614,9 @@
       "parentChId": null,
       "created": 1783918591136,
       "subAnalyses": [],
-      "teamStatus": "Not Started",
+      "teamStatus": "Report Ready",
       "startedAt": "2026-07-14T04:03:21.699Z",
-      "reportAt": null,
+      "reportAt": "2026-12-03T06:15:33.257Z",
       "holdDays": 0,
       "holdStart": null,
       "sampleSheet": [
