@@ -41431,7 +41431,7 @@
     {
       "id": "ebi2fzxz5",
       "chId": "CH2627-923",
-      "ftp": "FTP_23112026_B",
+      "ftp": "FTP_03122026_B",
       "client": "Dr Nisha N Kannan_IIISER Thiruvananthapuram_923",
       "task": "oligodt RNA Seq",
       "samples": "12",
@@ -41439,7 +41439,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-09-07",
-      "due": "2026-12-06",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41447,12 +41447,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795430692617,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "07-09-2026",
@@ -41586,12 +41580,18 @@
           "client": "Dr Nisha N Kannan_IIISER Thiruvananthapuram",
           "labId": "12. w1118 ZT14 BR3"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "7fn4bj0ye",
       "chId": "CH2627-969",
-      "ftp": "FTP_23112026_C",
+      "ftp": "FTP_03122026_C",
       "client": "Prof. Syamantak Majumder_BITS Pilani_969",
       "task": "oligodt RNA Seq",
       "samples": "3",
@@ -41599,7 +41599,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-07",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41607,12 +41607,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795431241817,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": "2026-11-23T12:13:46.721Z",
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "07-10-2026",
@@ -41647,12 +41641,18 @@
           "client": "Prof. Syamantak Majumder_BITS",
           "labId": "TGF+si 1"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": "2026-11-23T12:13:46.721Z",
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "p2vyw82h7",
       "chId": "CH2627-970",
-      "ftp": "FTP_23112026_D",
+      "ftp": "FTP_03122026_D",
       "client": "Prof. Syamantak Majumder_BITS Pilani_970",
       "task": "Cut&Run",
       "samples": "3",
@@ -41660,7 +41660,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-07",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41668,12 +41668,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795431512231,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "07-10-2026",
@@ -41730,12 +41724,18 @@
           "client": "Prof. Syamantak Majumder_BITS Pilani",
           "labId": "INPUT"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "zn8tw61ep",
       "chId": "CH2627-975",
-      "ftp": "FTP_23112026_G",
+      "ftp": "FTP_03122026_G",
       "client": "Dr.Ajith Madhavan_Amrita School of Biotechnology_975",
       "task": "WGS",
       "samples": "1",
@@ -41743,7 +41743,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-15",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41751,12 +41751,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795431739383,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "15-10-2026",
@@ -41769,12 +41763,18 @@
           "client": "Dr.Ajith Madhavan_Amrita School of Biotechnology",
           "labId": "B.S DNA"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "mruv9bdeu",
       "chId": "CH2627-932-S1",
-      "ftp": "FTP_23112026_I",
+      "ftp": "FTP_03122026_I",
       "client": "Jaasmitha Popuri_SRM University-AP",
       "task": "WGS Phage",
       "samples": "1",
@@ -41782,7 +41782,7 @@
       "status": "Assigned",
       "type": "Secondary",
       "recvd": "2026-10-16",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41790,12 +41790,6 @@
       "notes": "",
       "parentChId": "CH2627-932",
       "created": 1795432265799,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "16-10-2026",
@@ -41808,12 +41802,18 @@
           "client": "Jaasmitha Popuri_SRM University-AP",
           "labId": "vB_Ab_P"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "7drglhsb3",
       "chId": "CH2627-978",
-      "ftp": "FTP_23112026_K",
+      "ftp": "FTP_03122026_K",
       "client": "Ayushi Singh_University of Delhi South Campus _978",
       "task": "WGS",
       "samples": "1",
@@ -41821,7 +41821,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-19",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41829,12 +41829,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795432455489,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "19-10-2026",
@@ -41847,12 +41841,18 @@
           "client": "Ayushi Singh_University of Delhi South Campus",
           "labId": "A1"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "tmse8i0m7",
       "chId": "CH2627-981",
-      "ftp": "FTP_23112026_M",
+      "ftp": "FTP_03122026_M",
       "client": "Dr Sadaf Khan _AMU._981",
       "task": "WGS",
       "samples": "1",
@@ -41860,7 +41860,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-28",
-      "due": "2026-12-12",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41868,12 +41868,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795432705656,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "28-10-2026",
@@ -41886,12 +41880,18 @@
           "client": "Dr Sadaf Khan _AMU.",
           "labId": "Xtns"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "8i46l47ko",
       "chId": "CH2627-1009",
-      "ftp": "FTP_23112026_O",
+      "ftp": "FTP_03122026_O",
       "client": "Dr. Avishek Banik_Nalgen Bio _1009",
       "task": "Shotgun",
       "samples": "1",
@@ -41907,12 +41907,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795432864180,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "12-11-2026",
@@ -41925,7 +41919,13 @@
           "client": "Dr. Avishek Banik_Nalgen Bio",
           "labId": "C1G"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "nwrbu4thp",
@@ -42634,11 +42634,11 @@
     {
       "id": "rghhwn2mh",
       "chId": "CH2627-972",
-      "ftp": "FTP_30112026_O",
+      "ftp": "FTP_03122026_Q",
       "client": "CH2627-972 Dr Dipshikha Chakravorty (Abhishek Biswas)_IISC (WTS)",
       "task": "WTS",
       "samples": "2",
-      "owner": "Hitesh Tikariha",
+      "owner": "Anushri Satam",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-11-27",
