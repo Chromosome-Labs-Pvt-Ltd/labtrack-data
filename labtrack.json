@@ -41652,7 +41652,7 @@
     {
       "id": "p2vyw82h7",
       "chId": "CH2627-970",
-      "ftp": "FTP_23112026_D",
+      "ftp": "FTP_03122026_D",
       "client": "Prof. Syamantak Majumder_BITS Pilani_970",
       "task": "Cut&Run",
       "samples": "3",
@@ -41660,7 +41660,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-10-07",
-      "due": "2026-12-08",
+      "due": "2026-12-18",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -41668,12 +41668,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1795431512231,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "07-10-2026",
@@ -41730,7 +41724,13 @@
           "client": "Prof. Syamantak Majumder_BITS Pilani",
           "labId": "INPUT"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "zn8tw61ep",
