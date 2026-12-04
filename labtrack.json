@@ -42759,7 +42759,42 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04875",
+          "exploratory": "",
+          "sampleType": "sand granules",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "F1-1 and F1-2"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04876",
+          "exploratory": "",
+          "sampleType": "sand granules",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "G1-1 and G1-2"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04877",
+          "exploratory": "",
+          "sampleType": "sand granules",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "P1"
+        }
+      ]
     }
   ],
   "workplan": [
