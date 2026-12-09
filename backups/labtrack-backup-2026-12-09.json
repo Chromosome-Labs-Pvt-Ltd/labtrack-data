@@ -40209,7 +40209,7 @@
       "client": "Dr Saravanan Matheshwaran_IIT Kanpur",
       "task": "Shotgun",
       "samples": "16",
-      "owner": "Bhavesh Ganesh Tiwarekar",
+      "owner": "Srushti Naik",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-09-04",
@@ -42625,9 +42625,9 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Started",
+      "teamStatus": "Report Ready",
       "startedAt": "2026-12-02T04:14:09.071Z",
-      "reportAt": null,
+      "reportAt": "2026-12-09T10:27:26.934Z",
       "holdDays": 0,
       "holdStart": null
     },
