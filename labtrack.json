@@ -42733,7 +42733,53 @@
       "startedAt": "2026-12-05T11:58:55.294Z",
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04555",
+          "exploratory": "",
+          "sampleType": "water",
+          "species": "",
+          "source": "leaf washing in saline",
+          "service": "",
+          "client": "Ms Rini _Future Biotech",
+          "labId": "P1"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04556",
+          "exploratory": "",
+          "sampleType": "water",
+          "species": "",
+          "source": "leaf washing in saline",
+          "service": "",
+          "client": "Ms Rini _Future Biotech",
+          "labId": "P2"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04557",
+          "exploratory": "",
+          "sampleType": "water",
+          "species": "",
+          "source": "leaf washing in saline",
+          "service": "",
+          "client": "Ms Rini _Future Biotech",
+          "labId": "P3"
+        },
+        {
+          "date": "03-11-2026",
+          "sampleId": "CL/2026/04558",
+          "exploratory": "",
+          "sampleType": "water",
+          "species": "",
+          "source": "leaf washing in saline",
+          "service": "",
+          "client": "Ms Rini _Future Biotech",
+          "labId": "P4"
+        }
+      ]
     },
     {
       "id": "kch409bf5",
