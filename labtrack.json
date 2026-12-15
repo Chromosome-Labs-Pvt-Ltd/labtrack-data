@@ -42935,6 +42935,32 @@
           "labId": "iWAT(486-M2x-KO)"
         }
       ]
+    },
+    {
+      "id": "phg1tzqvx",
+      "chId": "CH2627-1021",
+      "ftp": "FTP_14122026_C",
+      "client": "Dr. Jasmine_ZSI",
+      "task": "Shotgun",
+      "samples": "5",
+      "owner": "Sheetal Vishwakarma",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-13",
+      "due": "2026-12-28",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797312022950,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
