@@ -43101,6 +43101,32 @@
           "labId": "B. pumilus"
         }
       ]
+    },
+    {
+      "id": "p3b3n86ee",
+      "chId": "CH2627-1023",
+      "ftp": "FTP_14122026_F",
+      "client": "DR. VIKASH KUMAR_Nalgen_1023",
+      "task": "WGS",
+      "samples": "6",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-13",
+      "due": "2027-12-28",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797313167314,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
