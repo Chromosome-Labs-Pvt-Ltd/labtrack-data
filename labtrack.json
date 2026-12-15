@@ -40984,7 +40984,7 @@
       "task": "Metatranscriptomics",
       "samples": "7",
       "owner": "Anushri Satam",
-      "status": "Checked",
+      "status": "Assigned",
       "type": "New",
       "recvd": "2026-09-16",
       "due": "2026-12-12",
@@ -42841,6 +42841,32 @@
           "labId": "P1"
         }
       ]
+    },
+    {
+      "id": "wsjte3vyv",
+      "chId": "CH2627-998",
+      "ftp": "FTP_14122026_B",
+      "client": "Dr Sandeep M Eswarappa, (Ramon Boro)_ IISC",
+      "task": "HMR RNAseq",
+      "samples": "6",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-02",
+      "due": "2026-12-28",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797311863525,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
