@@ -43029,6 +43029,172 @@
           "labId": "6) BJAPS1"
         }
       ]
+    },
+    {
+      "id": "jalzrpf4k",
+      "chId": "CH2627-994",
+      "ftp": "FTP_14122026_E",
+      "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+      "task": "WGS",
+      "samples": "3",
+      "owner": "Anushri Satam",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-10-29",
+      "due": "2026-12-28",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797313010480,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04519",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Edwardsiella tarda",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "E. tarda"
+        },
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04520",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Edwardsiella anguillarum",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "E. anguillarum"
+        },
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04521",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Bacillus subtilis",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "B. subtilis"
+        },
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04522",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Bacillus pumilus",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "B. pumilus"
+        }
+      ]
+    },
+    {
+      "id": "p3b3n86ee",
+      "chId": "CH2627-1023",
+      "ftp": "FTP_14122026_F",
+      "client": "DR. VIKASH KUMAR_Nalgen_1023",
+      "task": "WGS",
+      "samples": "6",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-13",
+      "due": "2027-12-28",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797313167314,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04862",
+          "exploratory": "",
+          "sampleType": "DNA",
+          "species": "Penicillium citrinum",
+          "source": "",
+          "service": "WGS",
+          "client": "DR. VIKASH KUMAR_Nalgen",
+          "labId": "Sample-1"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04863",
+          "exploratory": "",
+          "sampleType": "DNA",
+          "species": "Aspergillus micronesiensis",
+          "source": "",
+          "service": "WGS",
+          "client": "DR. VIKASH KUMAR_Nalgen",
+          "labId": "Sample-2"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04864",
+          "exploratory": "",
+          "sampleType": "DNA",
+          "species": "Purpureocillium lilacinum",
+          "source": "",
+          "service": "WGS",
+          "client": "DR. VIKASH KUMAR_Nalgen",
+          "labId": "Sample-3"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04865",
+          "exploratory": "",
+          "sampleType": "DNA",
+          "species": "Lasiodiplodia theobromae",
+          "source": "",
+          "service": "WGS",
+          "client": "DR. VIKASH KUMAR_Nalgen",
+          "labId": "Sample-5"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04866",
+          "exploratory": "",
+          "sampleType": "DNA",
+          "species": "Cladosporium cladosporioides",
+          "source": "",
+          "service": "WGS",
+          "client": "DR. VIKASH KUMAR_Nalgen",
+          "labId": "Sample-6"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04867",
+          "exploratory": "",
+          "sampleType": "DNA",
+          "species": "Fusarium oxysporum",
+          "source": "",
+          "service": "WGS",
+          "client": "DR. VIKASH KUMAR_Nalgen",
+          "labId": "Sample-7"
+        }
+      ]
     }
   ],
   "workplan": [
