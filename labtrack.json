@@ -43029,6 +43029,32 @@
           "labId": "6) BJAPS1"
         }
       ]
+    },
+    {
+      "id": "jalzrpf4k",
+      "chId": "CH2627-994",
+      "ftp": "FTP_14122026_E",
+      "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+      "task": "WGS",
+      "samples": "3",
+      "owner": "Anushri Satam",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-10-29",
+      "due": "2026-12-28",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797313010480,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
