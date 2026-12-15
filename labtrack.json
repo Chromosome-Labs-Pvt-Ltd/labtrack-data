@@ -42866,7 +42866,75 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "02-11-2026",
+          "sampleId": "CL/2026/04537",
+          "exploratory": "",
+          "sampleType": "Mature adipocyte",
+          "species": "Mus musculus",
+          "source": "Adipose",
+          "service": "mRNA",
+          "client": "Dr Sandeep M Eswarappa, (Ramon Boro)_ IISC",
+          "labId": "iWAT(474-WT)"
+        },
+        {
+          "date": "02-11-2026",
+          "sampleId": "CL/2026/04538",
+          "exploratory": "",
+          "sampleType": "Mature adipocyte",
+          "species": "Mus musculus",
+          "source": "Adipose",
+          "service": "mRNA",
+          "client": "Dr Sandeep M Eswarappa, (Ramon Boro)_ IISC",
+          "labId": "iWAT(485-WT)"
+        },
+        {
+          "date": "02-11-2026",
+          "sampleId": "CL/2026/04539",
+          "exploratory": "",
+          "sampleType": "Mature adipocyte",
+          "species": "Mus musculus",
+          "source": "Adipose",
+          "service": "mRNA",
+          "client": "Dr Sandeep M Eswarappa, (Ramon Boro)_ IISC",
+          "labId": "iWAT(487-WT)"
+        },
+        {
+          "date": "02-11-2026",
+          "sampleId": "CL/2026/04540",
+          "exploratory": "",
+          "sampleType": "Mature adipocyte",
+          "species": "Mus musculus",
+          "source": "Adipose",
+          "service": "mRNA",
+          "client": "Dr Sandeep M Eswarappa, (Ramon Boro)_ IISC",
+          "labId": "iWAT(482-M2x-KO)"
+        },
+        {
+          "date": "02-11-2026",
+          "sampleId": "CL/2026/04541",
+          "exploratory": "",
+          "sampleType": "Mature adipocyte",
+          "species": "Mus musculus",
+          "source": "Adipose",
+          "service": "mRNA",
+          "client": "Dr Sandeep M Eswarappa, (Ramon Boro)_ IISC",
+          "labId": "iWAT(484-M2x-KO)"
+        },
+        {
+          "date": "02-11-2026",
+          "sampleId": "CL/2026/04542",
+          "exploratory": "",
+          "sampleType": "Mature adipocyte",
+          "species": "Mus musculus",
+          "source": "Adipose",
+          "service": "mRNA",
+          "client": "Dr Sandeep M Eswarappa, (Ramon Boro)_ IISC",
+          "labId": "iWAT(486-M2x-KO)"
+        }
+      ]
     }
   ],
   "workplan": [
