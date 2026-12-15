@@ -43719,6 +43719,15 @@
       "alerts": true,
       "role_type": "member",
       "color": "#c9a227"
+    },
+    {
+      "id": "qme7hpzvn",
+      "name": "Vikramjeet Mandal",
+      "email": "vikramjit@chromosomelabs.com",
+      "role": "",
+      "alerts": true,
+      "role_type": "member",
+      "color": "#7cb342"
     }
   ],
   "alertRules": {
