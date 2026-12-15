@@ -41643,9 +41643,9 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Started",
+      "teamStatus": "Report Ready",
       "startedAt": "2026-12-07T12:11:59.042Z",
-      "reportAt": null,
+      "reportAt": "2026-12-15T10:01:24.463Z",
       "holdDays": 0,
       "holdStart": null
     },
