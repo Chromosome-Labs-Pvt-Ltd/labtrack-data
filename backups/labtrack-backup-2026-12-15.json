@@ -40984,7 +40984,7 @@
       "task": "Metatranscriptomics",
       "samples": "7",
       "owner": "Anushri Satam",
-      "status": "Assigned",
+      "status": "Checked",
       "type": "New",
       "recvd": "2026-09-16",
       "due": "2026-12-12",
@@ -43719,6 +43719,23 @@
       "alerts": true,
       "role_type": "member",
       "color": "#c9a227"
+    },
+    {
+      "id": "qme7hpzvn",
+      "name": "Vikramjeet Mandal",
+      "email": "vikramjit@chromosomelabs.com",
+      "role": "",
+      "alerts": true,
+      "role_type": "member",
+      "color": "#5c6bc0"
+    },
+    {
+      "id": "vq8i6zbr6",
+      "name": "Virkamjeet Mandal",
+      "email": "virkamjeetmandal@lab.com",
+      "role": "",
+      "alerts": false,
+      "role_type": "member"
     }
   ],
   "alertRules": {
@@ -43767,6 +43784,12 @@
       "name": "Srushti Naik",
       "role_type": "member",
       "dispRole": "Analyst"
+    },
+    {
+      "id": "ri9kn25ul",
+      "name": "Vikramjeet Mandal",
+      "role_type": "member",
+      "dispRole": ""
     }
   ],
   "adminPin": "9ea63cd5ad7096f1441d93df7cdd5356012c0149ec6715ce355b97088712a327",
