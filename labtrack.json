@@ -43054,7 +43054,53 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04519",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Edwardsiella tarda",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "E. tarda"
+        },
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04520",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Edwardsiella anguillarum",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "E. anguillarum"
+        },
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04521",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Bacillus subtilis",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "B. subtilis"
+        },
+        {
+          "date": "29-10-2026",
+          "sampleId": "CL/2026/04522",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "Bacillus pumilus",
+          "source": "Fish",
+          "service": "WGS",
+          "client": "Dr. Tanmoy Gon Choudhury_Central Agricultural University",
+          "labId": "B. pumilus"
+        }
+      ]
     }
   ],
   "workplan": [
