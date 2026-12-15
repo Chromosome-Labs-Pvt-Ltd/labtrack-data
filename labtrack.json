@@ -42960,7 +42960,75 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04856",
+          "exploratory": "",
+          "sampleType": "Peatland Water sample",
+          "species": "Mixed / Environmental",
+          "source": "",
+          "service": "SHotgun",
+          "client": "Dr. Jasmine_ZSI",
+          "labId": "1) NGAPW1"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04857",
+          "exploratory": "",
+          "sampleType": "Peatland Water sample",
+          "species": "Mixed / Environmental",
+          "source": "",
+          "service": "SHotgun",
+          "client": "Dr. Jasmine_ZSI",
+          "labId": "2) KLAPW1"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04858",
+          "exploratory": "",
+          "sampleType": "Peatland Water sample",
+          "species": "Mixed / Environmental",
+          "source": "",
+          "service": "SHotgun",
+          "client": "Dr. Jasmine_ZSI",
+          "labId": "3) BJAPW1"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04859",
+          "exploratory": "",
+          "sampleType": "Peatland Water sample",
+          "species": "Mixed / Environmental",
+          "source": "",
+          "service": "SHotgun",
+          "client": "Dr. Jasmine_ZSI",
+          "labId": "4) NGAPS1"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04860",
+          "exploratory": "",
+          "sampleType": "Peatland Water sample",
+          "species": "Mixed / Environmental",
+          "source": "",
+          "service": "SHotgun",
+          "client": "Dr. Jasmine_ZSI",
+          "labId": "5) KLAPS1"
+        },
+        {
+          "date": "13-11-2026",
+          "sampleId": "CL/2026/04861",
+          "exploratory": "",
+          "sampleType": "Peatland Water sample",
+          "species": "Mixed / Environmental",
+          "source": "",
+          "service": "SHotgun",
+          "client": "Dr. Jasmine_ZSI",
+          "labId": "6) BJAPS1"
+        }
+      ]
     }
   ],
   "workplan": [
