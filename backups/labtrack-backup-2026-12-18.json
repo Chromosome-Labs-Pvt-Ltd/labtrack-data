@@ -41596,7 +41596,7 @@
       "task": "oligodt RNA Seq",
       "samples": "3",
       "owner": "Srushti Naik",
-      "status": "Assigned",
+      "status": "Completed",
       "type": "New",
       "recvd": "2026-10-07",
       "due": "2026-12-18",
@@ -41726,9 +41726,9 @@
         }
       ],
       "subAnalyses": [],
-      "teamStatus": "Started",
+      "teamStatus": "Report Ready",
       "startedAt": "2026-12-11T10:48:38.383Z",
-      "reportAt": null,
+      "reportAt": "2026-12-18T10:45:21.658Z",
       "holdDays": 0,
       "holdStart": null
     },
@@ -41779,7 +41779,7 @@
       "task": "WGS Phage",
       "samples": "1",
       "owner": "Anushri Satam",
-      "status": "Assigned",
+      "status": "Completed",
       "type": "Secondary",
       "recvd": "2026-10-16",
       "due": "2026-12-18",
@@ -41934,7 +41934,7 @@
       "client": "Dr Simmi Tomar_, Biomix _1006",
       "task": "WGS",
       "samples": "29",
-      "owner": "Hitesh Tikariha",
+      "owner": "Bhavesh Ganesh Tiwarekar",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-11-03",
@@ -43721,19 +43721,10 @@
       "color": "#c9a227"
     },
     {
-      "id": "qme7hpzvn",
-      "name": "Vikramjeet Mandal",
-      "email": "vikramjit@chromosomelabs.com",
-      "role": "",
-      "alerts": true,
-      "role_type": "member",
-      "color": "#5c6bc0"
-    },
-    {
-      "id": "vq8i6zbr6",
-      "name": "Virkamjeet Mandal",
-      "email": "virkamjeetmandal@lab.com",
-      "role": "",
+      "id": "n3lwcb0hc",
+      "name": "Vikramjit Mandal",
+      "email": "vikramjitmandal@lab.com",
+      "role": "Manager",
       "alerts": false,
       "role_type": "member"
     }
@@ -43786,10 +43777,10 @@
       "dispRole": "Analyst"
     },
     {
-      "id": "ri9kn25ul",
-      "name": "Vikramjeet Mandal",
+      "id": "vny256t2p",
+      "name": "Vikramjit Mandal",
       "role_type": "member",
-      "dispRole": ""
+      "dispRole": "Manager"
     }
   ],
   "adminPin": "9ea63cd5ad7096f1441d93df7cdd5356012c0149ec6715ce355b97088712a327",
