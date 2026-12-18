@@ -43730,10 +43730,10 @@
       "color": "#5c6bc0"
     },
     {
-      "id": "1s6tvf6al",
-      "name": "Vikramjit Mandal",
-      "email": "vikramjitmandal@lab.com",
-      "role": "Manager",
+      "id": "vq8i6zbr6",
+      "name": "Virkamjeet Mandal",
+      "email": "virkamjeetmandal@lab.com",
+      "role": "",
       "alerts": false,
       "role_type": "member"
     }
@@ -43784,18 +43784,6 @@
       "name": "Srushti Naik",
       "role_type": "member",
       "dispRole": "Analyst"
-    },
-    {
-      "id": "ri9kn25ul",
-      "name": "Vikramjeet Mandal",
-      "role_type": "member",
-      "dispRole": ""
-    },
-    {
-      "id": "jpohyu5q6",
-      "name": "Vikramjit Mandal",
-      "role_type": "member",
-      "dispRole": "Manager"
     }
   ],
   "adminPin": "9ea63cd5ad7096f1441d93df7cdd5356012c0149ec6715ce355b97088712a327",
