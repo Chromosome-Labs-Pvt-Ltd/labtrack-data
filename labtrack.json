@@ -43719,6 +43719,14 @@
       "alerts": true,
       "role_type": "member",
       "color": "#c9a227"
+    },
+    {
+      "id": "n3lwcb0hc",
+      "name": "Vikramjit Mandal",
+      "email": "vikramjitmandal@lab.com",
+      "role": "Manager",
+      "alerts": false,
+      "role_type": "member"
     }
   ],
   "alertRules": {
@@ -43767,6 +43775,12 @@
       "name": "Srushti Naik",
       "role_type": "member",
       "dispRole": "Analyst"
+    },
+    {
+      "id": "vny256t2p",
+      "name": "Vikramjit Mandal",
+      "role_type": "member",
+      "dispRole": "Manager"
     }
   ],
   "adminPin": "9ea63cd5ad7096f1441d93df7cdd5356012c0149ec6715ce355b97088712a327",
