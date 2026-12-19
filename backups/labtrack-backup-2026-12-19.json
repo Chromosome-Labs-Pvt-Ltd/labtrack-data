@@ -41596,7 +41596,7 @@
       "task": "oligodt RNA Seq",
       "samples": "3",
       "owner": "Srushti Naik",
-      "status": "Assigned",
+      "status": "Completed",
       "type": "New",
       "recvd": "2026-10-07",
       "due": "2026-12-18",
@@ -41934,7 +41934,7 @@
       "client": "Dr Simmi Tomar_, Biomix _1006",
       "task": "WGS",
       "samples": "29",
-      "owner": "Hitesh Tikariha",
+      "owner": "Bhavesh Ganesh Tiwarekar",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-11-03",
@@ -42789,7 +42789,7 @@
       "task": "16S",
       "samples": "3",
       "owner": "Hetvi Suchak",
-      "status": "Assigned",
+      "status": "Completed",
       "type": "New",
       "recvd": "2026-12-03",
       "due": "2026-12-18",
@@ -43719,6 +43719,14 @@
       "alerts": true,
       "role_type": "member",
       "color": "#c9a227"
+    },
+    {
+      "id": "n3lwcb0hc",
+      "name": "Vikramjit Mandal",
+      "email": "vikramjitmandal@lab.com",
+      "role": "Manager",
+      "alerts": false,
+      "role_type": "member"
     }
   ],
   "alertRules": {
@@ -43767,6 +43775,12 @@
       "name": "Srushti Naik",
       "role_type": "member",
       "dispRole": "Analyst"
+    },
+    {
+      "id": "vny256t2p",
+      "name": "Vikramjit Mandal",
+      "role_type": "member",
+      "dispRole": "Manager"
     }
   ],
   "adminPin": "9ea63cd5ad7096f1441d93df7cdd5356012c0149ec6715ce355b97088712a327",
