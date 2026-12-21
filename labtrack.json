@@ -43195,6 +43195,32 @@
           "labId": "Sample-7"
         }
       ]
+    },
+    {
+      "id": "md6wfbqks",
+      "chId": "CH2627-1012",
+      "ftp": "FTP_21122026_D",
+      "client": "Sudharson.N _Symbiont Life Sciences,_1012",
+      "task": "16S",
+      "samples": "16",
+      "owner": "Anushri Satam",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-12-03",
+      "due": "2027-01-03",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797842837461,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
