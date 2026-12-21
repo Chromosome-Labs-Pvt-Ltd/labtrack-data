@@ -43429,6 +43429,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "7yisowvg9",
+      "chId": "CH2627-962",
+      "ftp": "FTP_21122026_M",
+      "client": "Dr Dipshikha Chakravorty (Abhishek Biswas)_IISC _962",
+      "task": "16S",
+      "samples": "2",
+      "owner": "Hetvi Suchak",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-27",
+      "due": "2027-01-05",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797850292440,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
