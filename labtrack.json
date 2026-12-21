@@ -43273,6 +43273,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "hu6uzb33v",
+      "chId": "CH2627-1037",
+      "ftp": "FTP_21122026_G",
+      "client": "Dr Gulshan Kumar_ Anuvanshiki _1037",
+      "task": "16S",
+      "samples": "1",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-25",
+      "due": "2027-01-05",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797843746593,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
