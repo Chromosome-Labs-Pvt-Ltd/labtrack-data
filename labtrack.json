@@ -43299,6 +43299,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "sykaesf7y",
+      "chId": "CH2627-1038",
+      "ftp": "FTP_21122026_H",
+      "client": "Dr.Minakshi Puzari_Utkarsh Biotech _1038",
+      "task": "16S",
+      "samples": "1",
+      "owner": "Srushti Naik",
+      "status": "Data Awaited",
+      "type": "New",
+      "recvd": "2026-11-25",
+      "due": "2027-01-05",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797843839337,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
