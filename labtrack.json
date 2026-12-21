@@ -43351,6 +43351,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "gtjg3oj0p",
+      "chId": "CH2627-1041",
+      "ftp": "FTP_21122026_J",
+      "client": "Sudharson.N_Symbiont Life Sciences _1041",
+      "task": "16S",
+      "samples": "1",
+      "owner": "Hetvi Suchak",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-24",
+      "due": "2027-01-02",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797844009976,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
