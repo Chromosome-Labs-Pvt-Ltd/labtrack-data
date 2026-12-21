@@ -43481,6 +43481,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "7kpnjf6aw",
+      "chId": "Ch2627-1049",
+      "ftp": "FTP_21122026_Q",
+      "client": "Barcode biosciences_1049",
+      "task": "16S",
+      "samples": "3",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-12-01",
+      "due": "2027-01-05",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797850524507,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
