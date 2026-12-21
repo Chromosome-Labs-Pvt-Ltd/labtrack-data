@@ -43247,6 +43247,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "0jwbmi5o0",
+      "chId": "CH2627-1036",
+      "ftp": "FTP_21122026_F",
+      "client": "Ankur Mishra_LU_1036",
+      "task": "16S",
+      "samples": "12",
+      "owner": "Sheetal Vishwakarma",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-23",
+      "due": "2027-01-05",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797843418119,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
