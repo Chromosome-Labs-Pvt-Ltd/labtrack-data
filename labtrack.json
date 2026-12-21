@@ -43403,6 +43403,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "j77we81ek",
+      "chId": "CH2627-1043",
+      "ftp": "FTP_21122026_L",
+      "client": "Shiuly_Lucknow University_1043",
+      "task": "16S",
+      "samples": "39",
+      "owner": "Anushri Satam",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-12-21",
+      "due": "2027-01-02",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1797844166121,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
