@@ -43610,7 +43610,20 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "24-11-2026",
+          "sampleId": "CL/2026/05044",
+          "exploratory": "",
+          "sampleType": "Fungal isolate",
+          "species": "Verticillium",
+          "source": "Soil",
+          "service": "complete ITS region",
+          "client": "Zytex Biotech Pvt Ltd",
+          "labId": "ZBVL24"
+        }
+      ]
     },
     {
       "id": "j77we81ek",
