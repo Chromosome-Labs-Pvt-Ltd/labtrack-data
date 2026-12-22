@@ -43246,7 +43246,20 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "24-11-2026",
+          "sampleId": "CL/2026/05009",
+          "exploratory": "",
+          "sampleType": "Insect",
+          "species": "Insect",
+          "source": "Insect gut",
+          "service": "16S",
+          "client": "Dr.Minakshi Puzari_Utkarsh Biotech",
+          "labId": "Sample Lt"
+        }
+      ]
     },
     {
       "id": "0jwbmi5o0",
