@@ -43571,7 +43571,20 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "24-11-2026",
+          "sampleId": "CL/2026/05043",
+          "exploratory": "ENV Slurry",
+          "sampleType": "",
+          "species": "ENV Slurry",
+          "source": "ENV Slurry",
+          "service": "16s",
+          "client": "Sudharson.N_Symbiont Life Sciences",
+          "labId": "AMX 2026"
+        }
+      ]
     },
     {
       "id": "p09p9xoyk",
