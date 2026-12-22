@@ -43454,7 +43454,31 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "27-11-2026",
+          "sampleId": "CL/2026/05110",
+          "exploratory": "",
+          "sampleType": "Cells",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Dr Dipshikha Chakravorty (Abhishek Biswas)_IISC",
+          "labId": "1. STM WT"
+        },
+        {
+          "date": "27-11-2026",
+          "sampleId": "CL/2026/05111",
+          "exploratory": "",
+          "sampleType": "Cells",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Dr Dipshikha Chakravorty (Abhishek Biswas)_IISC",
+          "labId": "2. Cryptococcus neoformans"
+        }
+      ]
     },
     {
       "id": "1ai58u0rv",
