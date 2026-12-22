@@ -44156,7 +44156,141 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05247",
+          "exploratory": "",
+          "sampleType": "Eukaryotes - Animal / Human",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 1 POOL 1"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05248",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 1 POOL 2"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05249",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 1 POOL 3"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05250",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 2 POOL 1"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05251",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 2 POOL 2"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05252",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 2 POOL 3"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05253",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 3 POOL 1"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05254",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 3 POOL 2"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05255",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 3 POOL 3"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05256",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 4 POOL 1"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05257",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 4 POOL 2"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05258",
+          "exploratory": "",
+          "sampleType": "",
+          "species": "",
+          "source": "",
+          "service": "16s",
+          "client": "Sudharson.N _Symbiont Life Sciences,",
+          "labId": "TREATMENT 4 POOL 3"
+        }
+      ]
     },
     {
       "id": "7kpnjf6aw",
