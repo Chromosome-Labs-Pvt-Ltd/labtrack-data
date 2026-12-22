@@ -43510,7 +43510,42 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "24-11-2026",
+          "sampleId": "CL/2026/05040",
+          "exploratory": "",
+          "sampleType": "slurry",
+          "species": "ENV Slurry",
+          "source": "ENV Slurry",
+          "service": "16s",
+          "client": "Sudharson.N_Symbiont Life Sciences",
+          "labId": "AGBR M"
+        },
+        {
+          "date": "24-11-2026",
+          "sampleId": "CL/2026/05041",
+          "exploratory": "",
+          "sampleType": "slurry",
+          "species": "ENV Slurry",
+          "source": "ENV Slurry",
+          "service": "16s",
+          "client": "Sudharson.N_Symbiont Life Sciences",
+          "labId": "GAS M"
+        },
+        {
+          "date": "24-11-2026",
+          "sampleId": "CL/2026/05042",
+          "exploratory": "",
+          "sampleType": "slurry",
+          "species": "ENV Slurry",
+          "source": "ENV Slurry",
+          "service": "16s",
+          "client": "Sudharson.N_Symbiont Life Sciences",
+          "labId": "GAS G"
+        }
+      ]
     },
     {
       "id": "gtjg3oj0p",
