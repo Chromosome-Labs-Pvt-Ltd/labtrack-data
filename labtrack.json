@@ -44316,7 +44316,42 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "01-12-2026",
+          "sampleId": "CL/2026/05115",
+          "exploratory": "",
+          "sampleType": "water",
+          "species": "Metagenonme",
+          "source": "Water",
+          "service": "16s",
+          "client": "Barcode lifescience",
+          "labId": "Sludge 1"
+        },
+        {
+          "date": "01-12-2026",
+          "sampleId": "CL/2026/05116",
+          "exploratory": "",
+          "sampleType": "water",
+          "species": "Metagenonme",
+          "source": "Water",
+          "service": "16s",
+          "client": "Barcode lifescience",
+          "labId": "Sludge 2"
+        },
+        {
+          "date": "01-12-2026",
+          "sampleId": "CL/2026/05117",
+          "exploratory": "",
+          "sampleType": "water",
+          "species": "Metagenonme",
+          "source": "Water",
+          "service": "16s",
+          "client": "Barcode lifescience",
+          "labId": "Sludge 3"
+        }
+      ]
     },
     {
       "id": "iciks5zv4",
