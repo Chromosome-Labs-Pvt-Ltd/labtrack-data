@@ -43285,7 +43285,141 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/04996",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "M1"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/04997",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "M2"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/04998",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "M3"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/04999",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "M4"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05000",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "M5"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05001",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "M6"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05002",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "F1"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05003",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "F2"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05004",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "F3"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05005",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "F4"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05006",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "F5"
+        },
+        {
+          "date": "23-11-2026",
+          "sampleId": "CL/2026/05007",
+          "exploratory": "",
+          "sampleType": "soil",
+          "species": "soil",
+          "source": "",
+          "service": "16S",
+          "client": "Ankur Mishra_LU",
+          "labId": "F6"
+        }
+      ]
     },
     {
       "id": "hu6uzb33v",
