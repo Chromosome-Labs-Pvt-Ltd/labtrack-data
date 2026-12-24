@@ -44378,32 +44378,6 @@
       "reportAt": "2026-12-22T04:34:19.546Z",
       "holdDays": 0,
       "holdStart": null
-    },
-    {
-      "id": "bjky0rdq0",
-      "chId": "CH2627-1044",
-      "ftp": "",
-      "client": "Dr. Saugata Hazra_IIT Roorki",
-      "task": "WGS Hybrid",
-      "samples": "6",
-      "owner": "Anushri Satam",
-      "status": "Assigned",
-      "type": "New",
-      "recvd": "2026-12-24",
-      "due": "2027-01-05",
-      "seqRun": "",
-      "seqDate": "",
-      "gsheet": "",
-      "dataGb": 0,
-      "notes": "",
-      "parentChId": null,
-      "created": 1798097727192,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null
     }
   ],
   "workplan": [
