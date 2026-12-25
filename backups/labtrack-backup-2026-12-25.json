@@ -44382,11 +44382,11 @@
     {
       "id": "bjky0rdq0",
       "chId": "CH2627-1044",
-      "ftp": "",
+      "ftp": "/data/incoming/25122026, /data/incoming/CH2627_1044_Dec_21_2026",
       "client": "Dr. Saugata Hazra_IIT Roorki",
       "task": "WGS Hybrid",
       "samples": "6",
-      "owner": "Anushri Satam",
+      "owner": "Hetvi Suchak",
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-12-24",
@@ -44403,7 +44403,75 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "13-07-2026",
+          "sampleId": "CL/2026/02859",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "clinical isolates obtained from leukemia patients",
+          "source": "clinical isolates obtained from leukemia patients",
+          "service": "WGS",
+          "client": "Dr. Saugata Hazra_IIT Roorki",
+          "labId": "AR02"
+        },
+        {
+          "date": "13-07-2026",
+          "sampleId": "CL/2026/02861",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "clinical isolates obtained from leukemia patients",
+          "source": "clinical isolates obtained from leukemia patients",
+          "service": "WGS",
+          "client": "Dr. Saugata Hazra_IIT Roorki",
+          "labId": "AR05"
+        },
+        {
+          "date": "13-07-2026",
+          "sampleId": "CL/2026/02863",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "clinical isolates obtained from leukemia patients",
+          "source": "clinical isolates obtained from leukemia patients",
+          "service": "WGS",
+          "client": "Dr. Saugata Hazra_IIT Roorki",
+          "labId": "CH09"
+        },
+        {
+          "date": "13-07-2026",
+          "sampleId": "CL/2026/02864",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "clinical isolates obtained from leukemia patients",
+          "source": "clinical isolates obtained from leukemia patients",
+          "service": "WGS",
+          "client": "Dr. Saugata Hazra_IIT Roorki",
+          "labId": "CH12"
+        },
+        {
+          "date": "13-07-2026",
+          "sampleId": "CL/2026/02865",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "clinical isolates obtained from leukemia patients",
+          "source": "clinical isolates obtained from leukemia patients",
+          "service": "WGS",
+          "client": "Dr. Saugata Hazra_IIT Roorki",
+          "labId": "CH16"
+        },
+        {
+          "date": "10-08-2026",
+          "sampleId": "CL/2026/03270",
+          "exploratory": "",
+          "sampleType": "culture plate",
+          "species": "clinical isolates obtained from leukemia patients",
+          "source": "clinical isolates obtained from leukemia patients",
+          "service": "WGS",
+          "client": "Dr. Saugata Hazra_IIT Roorki",
+          "labId": "CH08"
+        }
+      ]
     }
   ],
   "workplan": [
