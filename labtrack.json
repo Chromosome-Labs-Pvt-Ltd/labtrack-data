@@ -44550,6 +44550,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "c28aoo0tc",
+      "chId": "CH2627-1013",
+      "ftp": "FTP_28122026_G",
+      "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio_1013",
+      "task": "Bacterial RNA seq",
+      "samples": "8",
+      "owner": "Anushri Satam",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-12",
+      "due": "2027-01-11",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1798384868345,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
