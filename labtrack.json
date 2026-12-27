@@ -44524,6 +44524,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "a61o1n8oq",
+      "chId": "CH2627-1017",
+      "ftp": "FTP_28122026_E",
+      "client": "Dr Nimisha (Samakshi Pandey) _GGSIP University _1017",
+      "task": "oligodt RNA Seq",
+      "samples": "4",
+      "owner": "Hetvi Suchak",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-12",
+      "due": "2027-01-11",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1798384334276,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
