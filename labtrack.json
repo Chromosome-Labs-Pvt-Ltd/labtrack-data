@@ -44628,6 +44628,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "yfjxug58e",
+      "chId": "CH2627-1051",
+      "ftp": "FTP_28122026_O",
+      "client": "Dr. Mrinalini Shotgun Metagenomics _1051",
+      "task": "Shotgun",
+      "samples": "4",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-12-04",
+      "due": "2027-01-15",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1798385539118,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
