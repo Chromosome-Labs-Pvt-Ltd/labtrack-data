@@ -44576,6 +44576,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "zt5mn56q9",
+      "chId": "CH2627-890",
+      "ftp": "FTP_28122026_H",
+      "client": "Dr.Manoj. P . Brahmane (Amol ) _CIFE _890",
+      "task": "oligodt RNA Seq",
+      "samples": "9",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-10-27",
+      "due": "2027-01-11",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1798385024934,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
