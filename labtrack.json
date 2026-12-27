@@ -44472,6 +44472,32 @@
           "labId": "CH08"
         }
       ]
+    },
+    {
+      "id": "c5xi4ed6r",
+      "chId": "CH2627-1003",
+      "ftp": "FTP_28122026_A",
+      "client": "Dr. Raju Mukherjee_IISER, Tirupati _1003",
+      "task": "Bacterial RNA seq",
+      "samples": "6",
+      "owner": "Srushti Naik",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-03",
+      "due": "2027-01-15",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1798383922151,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
