@@ -44602,6 +44602,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "y80ovp5lw",
+      "chId": "Ethicare-S1",
+      "ftp": "FTP_28122026_J",
+      "client": "Ethicare_Vaginal _ Batch 1 - Flex",
+      "task": "Shotgun",
+      "samples": "60",
+      "owner": "Sheetal Vishwakarma",
+      "status": "Assigned",
+      "type": "Secondary",
+      "recvd": "2026-12-27",
+      "due": "2027-01-22",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": "Ethicare",
+      "created": 1798385205416,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
