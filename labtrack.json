@@ -44602,6 +44602,32 @@
       "reportAt": null,
       "holdDays": 0,
       "holdStart": null
+    },
+    {
+      "id": "w3myju1el",
+      "chId": "CH2526-317",
+      "ftp": "FTP_28122026_K",
+      "client": "Prof Tanmay Dutta_IIT Delhi ( WTS )_317",
+      "task": "RNA-Seq",
+      "samples": "1",
+      "owner": "Hetvi Suchak",
+      "status": "Assigned",
+      "type": "New",
+      "recvd": "2026-11-25",
+      "due": "2027-01-11",
+      "seqRun": "",
+      "seqDate": "",
+      "gsheet": "",
+      "dataGb": 0,
+      "notes": "",
+      "parentChId": null,
+      "created": 1798385435558,
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     }
   ],
   "workplan": [
