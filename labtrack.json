@@ -42862,9 +42862,9 @@
       "parentChId": null,
       "created": 1797311863525,
       "subAnalyses": [],
-      "teamStatus": "Started",
+      "teamStatus": "Report Ready",
       "startedAt": "2026-12-18T10:09:29.185Z",
-      "reportAt": null,
+      "reportAt": "2026-12-28T04:09:17.842Z",
       "holdDays": 0,
       "holdStart": null,
       "sampleSheet": [
