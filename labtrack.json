@@ -44497,75 +44497,7 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null,
-      "sampleSheet": [
-        {
-          "date": "CL/2026/04588",
-          "sampleId": "",
-          "exploratory": "Cell Pellet (flash-frozen)",
-          "sampleType": "",
-          "species": "Mycobacterium smegmatis mc2155",
-          "source": "Mycobacterium smegmatis mc2155",
-          "service": "WTS",
-          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
-          "labId": "WTX1"
-        },
-        {
-          "date": "CL/2026/04589",
-          "sampleId": "",
-          "exploratory": "Cell Pellet (flash-frozen)",
-          "sampleType": "",
-          "species": "Mycobacterium smegmatis mc2155",
-          "source": "Mycobacterium smegmatis mc2155",
-          "service": "WTS",
-          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
-          "labId": "WTX2"
-        },
-        {
-          "date": "CL/2026/04590",
-          "sampleId": "",
-          "exploratory": "Cell Pellet (flash-frozen)",
-          "sampleType": "",
-          "species": "Mycobacterium smegmatis mc2155",
-          "source": "Mycobacterium smegmatis mc2155",
-          "service": "WTS",
-          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
-          "labId": "WTX3"
-        },
-        {
-          "date": "CL/2026/04591",
-          "sampleId": "",
-          "exploratory": "Cell Pellet (flash-frozen)",
-          "sampleType": "",
-          "species": "Mycobacterium smegmatis mc2155",
-          "source": "Mycobacterium smegmatis mc2155",
-          "service": "WTS",
-          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
-          "labId": "TN19_1"
-        },
-        {
-          "date": "CL/2026/04592",
-          "sampleId": "",
-          "exploratory": "Cell Pellet (flash-frozen)",
-          "sampleType": "",
-          "species": "Mycobacterium smegmatis mc2155",
-          "source": "Mycobacterium smegmatis mc2155",
-          "service": "WTS",
-          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
-          "labId": "TN19_2"
-        },
-        {
-          "date": "CL/2026/04593",
-          "sampleId": "",
-          "exploratory": "Cell Pellet (flash-frozen)",
-          "sampleType": "",
-          "species": "Mycobacterium smegmatis mc2155",
-          "source": "Mycobacterium smegmatis mc2155",
-          "service": "WTS",
-          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
-          "labId": "TN19_3"
-        }
-      ]
+      "holdStart": null
     },
     {
       "id": "fegpyud8z",
@@ -44582,7 +44514,7 @@
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
-      "dataGb": 0,
+      "dataGb": 15,
       "notes": "",
       "parentChId": null,
       "created": 1798384176837,
