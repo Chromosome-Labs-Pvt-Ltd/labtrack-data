@@ -44497,7 +44497,75 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "CL/2026/04588",
+          "sampleId": "",
+          "exploratory": "Cell Pellet (flash-frozen)",
+          "sampleType": "",
+          "species": "Mycobacterium smegmatis mc2155",
+          "source": "Mycobacterium smegmatis mc2155",
+          "service": "WTS",
+          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
+          "labId": "WTX1"
+        },
+        {
+          "date": "CL/2026/04589",
+          "sampleId": "",
+          "exploratory": "Cell Pellet (flash-frozen)",
+          "sampleType": "",
+          "species": "Mycobacterium smegmatis mc2155",
+          "source": "Mycobacterium smegmatis mc2155",
+          "service": "WTS",
+          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
+          "labId": "WTX2"
+        },
+        {
+          "date": "CL/2026/04590",
+          "sampleId": "",
+          "exploratory": "Cell Pellet (flash-frozen)",
+          "sampleType": "",
+          "species": "Mycobacterium smegmatis mc2155",
+          "source": "Mycobacterium smegmatis mc2155",
+          "service": "WTS",
+          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
+          "labId": "WTX3"
+        },
+        {
+          "date": "CL/2026/04591",
+          "sampleId": "",
+          "exploratory": "Cell Pellet (flash-frozen)",
+          "sampleType": "",
+          "species": "Mycobacterium smegmatis mc2155",
+          "source": "Mycobacterium smegmatis mc2155",
+          "service": "WTS",
+          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
+          "labId": "TN19_1"
+        },
+        {
+          "date": "CL/2026/04592",
+          "sampleId": "",
+          "exploratory": "Cell Pellet (flash-frozen)",
+          "sampleType": "",
+          "species": "Mycobacterium smegmatis mc2155",
+          "source": "Mycobacterium smegmatis mc2155",
+          "service": "WTS",
+          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
+          "labId": "TN19_2"
+        },
+        {
+          "date": "CL/2026/04593",
+          "sampleId": "",
+          "exploratory": "Cell Pellet (flash-frozen)",
+          "sampleType": "",
+          "species": "Mycobacterium smegmatis mc2155",
+          "source": "Mycobacterium smegmatis mc2155",
+          "service": "WTS",
+          "client": "Dr. Raju Mukherjee_IISER, Tirupati",
+          "labId": "TN19_3"
+        }
+      ]
     },
     {
       "id": "fegpyud8z",
@@ -44505,7 +44573,7 @@
       "ftp": "FTP_28122026_C",
       "client": "Dr Ranjana Pathania_Avik Pathak_1057",
       "task": "Bacterial RNA seq",
-      "samples": "6",
+      "samples": "8",
       "owner": "Anushri Satam",
       "status": "Assigned",
       "type": "New",
@@ -44514,10 +44582,100 @@
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
-      "dataGb": 0,
+      "dataGb": 15,
       "notes": "",
       "parentChId": null,
       "created": 1798384176837,
+      "sampleSheet": [
+        {
+          "date": "CL/2026/05126",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "WT1"
+        },
+        {
+          "date": "CL/2026/05127",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "WT2"
+        },
+        {
+          "date": "CL/2026/05128",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysE 1"
+        },
+        {
+          "date": "CL/2026/05129",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysE 2"
+        },
+        {
+          "date": "CL/2026/05130",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "Δcbl 1"
+        },
+        {
+          "date": "CL/2026/05131",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "Δcbl 2"
+        },
+        {
+          "date": "CL/2026/05132",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysEΔcbl 1"
+        },
+        {
+          "date": "CL/2026/05133",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysEΔcbl 2"
+        }
+      ],
       "subAnalyses": [],
       "teamStatus": "Not Started",
       "startedAt": null,
@@ -44549,7 +44707,53 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "CL/2026/04781",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "1"
+        },
+        {
+          "date": "CL/2026/04782",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "2"
+        },
+        {
+          "date": "CL/2026/04783",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "3"
+        },
+        {
+          "date": "CL/2026/04784",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "4"
+        }
+      ]
     },
     {
       "id": "c28aoo0tc",
