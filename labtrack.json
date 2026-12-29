@@ -44523,7 +44523,97 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "CL/2026/05126",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "WT1"
+        },
+        {
+          "date": "CL/2026/05127",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "WT2"
+        },
+        {
+          "date": "CL/2026/05128",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysE 1"
+        },
+        {
+          "date": "CL/2026/05129",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysE 2"
+        },
+        {
+          "date": "CL/2026/05130",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "Δcbl 1"
+        },
+        {
+          "date": "CL/2026/05131",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "Δcbl 2"
+        },
+        {
+          "date": "CL/2026/05132",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysEΔcbl 1"
+        },
+        {
+          "date": "CL/2026/05133",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "Acinetobacter baumannii",
+          "source": "Bacterial cell",
+          "service": "WTS",
+          "client": "Dr  Ranjana Pathania_Avik Pathak",
+          "labId": "ΔcysEΔcbl 2"
+        }
+      ]
     },
     {
       "id": "a61o1n8oq",
