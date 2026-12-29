@@ -44505,7 +44505,7 @@
       "ftp": "FTP_28122026_C",
       "client": "Dr Ranjana Pathania_Avik Pathak_1057",
       "task": "Bacterial RNA seq",
-      "samples": "6",
+      "samples": "8",
       "owner": "Anushri Satam",
       "status": "Assigned",
       "type": "New",
@@ -44518,12 +44518,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1798384176837,
-      "subAnalyses": [],
-      "teamStatus": "Not Started",
-      "startedAt": null,
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "CL/2026/05126",
@@ -44613,7 +44607,13 @@
           "client": "Dr  Ranjana Pathania_Avik Pathak",
           "labId": "ΔcysEΔcbl 2"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Not Started",
+      "startedAt": null,
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "a61o1n8oq",
