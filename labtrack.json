@@ -44779,7 +44779,97 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "CL/2026/04760",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "10^6 to 10^8 cells per sample.",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "C1"
+        },
+        {
+          "date": "CL/2026/04761",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "C2"
+        },
+        {
+          "date": "CL/2026/04762",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "P1"
+        },
+        {
+          "date": "CL/2026/04763",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "P2"
+        },
+        {
+          "date": "CL/2026/04764",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "D1"
+        },
+        {
+          "date": "CL/2026/04765",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "D2"
+        },
+        {
+          "date": "CL/2026/04766",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "PD1"
+        },
+        {
+          "date": "CL/2026/04767",
+          "sampleId": "",
+          "exploratory": "Bacterial pellet",
+          "sampleType": "",
+          "species": "Bacteria",
+          "source": "Pseudomonas aeruginosa",
+          "service": "WTS",
+          "client": "Prof. Anindya Sundar Ghosh_Nalgen Bio",
+          "labId": "PD2"
+        }
+      ]
     },
     {
       "id": "zt5mn56q9",
