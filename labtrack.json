@@ -44639,7 +44639,53 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "CL/2026/04781",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "1"
+        },
+        {
+          "date": "CL/2026/04782",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "2"
+        },
+        {
+          "date": "CL/2026/04783",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "3"
+        },
+        {
+          "date": "CL/2026/04784",
+          "sampleId": "",
+          "exploratory": "RNA",
+          "sampleType": "",
+          "species": "",
+          "source": "yeast",
+          "service": "mRNA",
+          "client": "Dr Nimisha Samakshi Pandey _GGSIP University",
+          "labId": "4"
+        }
+      ]
     },
     {
       "id": "c28aoo0tc",
