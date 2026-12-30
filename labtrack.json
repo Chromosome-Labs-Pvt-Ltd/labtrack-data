@@ -44947,7 +44947,53 @@
       "startedAt": null,
       "reportAt": null,
       "holdDays": 0,
-      "holdStart": null
+      "holdStart": null,
+      "sampleSheet": [
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05166",
+          "exploratory": "",
+          "sampleType": "stool",
+          "species": "",
+          "source": "",
+          "service": "SHOTGUN",
+          "client": "Dr. Mrinalini Shotgun Metagenomics",
+          "labId": "saisha manjrekar"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05167",
+          "exploratory": "",
+          "sampleType": "stool",
+          "species": "",
+          "source": "",
+          "service": "SHOTGUN",
+          "client": "Dr. Mrinalini Shotgun Metagenomics",
+          "labId": "swarnika manjrekar"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05168",
+          "exploratory": "",
+          "sampleType": "stool",
+          "species": "",
+          "source": "",
+          "service": "SHOTGUN",
+          "client": "Dr. Mrinalini Shotgun Metagenomics",
+          "labId": "aarvi lokpuram"
+        },
+        {
+          "date": "04-12-2026",
+          "sampleId": "CL/2026/05169",
+          "exploratory": "",
+          "sampleType": "stool",
+          "species": "",
+          "source": "",
+          "service": "SHOTGUN",
+          "client": "Dr. Mrinalini Shotgun Metagenomics",
+          "labId": "1PMR108663"
+        }
+      ]
     }
   ],
   "workplan": [
