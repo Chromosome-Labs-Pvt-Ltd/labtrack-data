@@ -43113,7 +43113,7 @@
       "status": "Assigned",
       "type": "New",
       "recvd": "2026-11-13",
-      "due": "2027-12-28",
+      "due": "2026-12-28",
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
@@ -43121,12 +43121,6 @@
       "notes": "",
       "parentChId": null,
       "created": 1797313167314,
-      "subAnalyses": [],
-      "teamStatus": "Started",
-      "startedAt": "2026-12-31T09:43:02.804Z",
-      "reportAt": null,
-      "holdDays": 0,
-      "holdStart": null,
       "sampleSheet": [
         {
           "date": "13-11-2026",
@@ -43194,7 +43188,13 @@
           "client": "DR. VIKASH KUMAR_Nalgen",
           "labId": "Sample-7"
         }
-      ]
+      ],
+      "subAnalyses": [],
+      "teamStatus": "Started",
+      "startedAt": "2026-12-31T09:43:02.804Z",
+      "reportAt": null,
+      "holdDays": 0,
+      "holdStart": null
     },
     {
       "id": "md6wfbqks",
@@ -44140,7 +44140,7 @@
       "task": "16S",
       "samples": "3",
       "owner": "Srushti Naik",
-      "status": "Assigned",
+      "status": "Completed",
       "type": "New",
       "recvd": "2026-12-01",
       "due": "2027-01-05",
