@@ -44090,7 +44090,7 @@
       "task": "16S + ITS",
       "samples": "4",
       "owner": "Hetvi Suchak",
-      "status": "Assigned",
+      "status": "Completed",
       "type": "New",
       "recvd": "2026-11-27",
       "due": "2027-01-05",
@@ -44538,7 +44538,7 @@
       "seqRun": "",
       "seqDate": "",
       "gsheet": "",
-      "dataGb": 0,
+      "dataGb": 21,
       "notes": "",
       "parentChId": null,
       "created": 1798384334276,
@@ -45365,7 +45365,7 @@
       "email": "vikramjitmandal@lab.com",
       "role": "Manager",
       "alerts": false,
-      "role_type": "member"
+      "role_type": "admin"
     }
   ],
   "alertRules": {
@@ -45418,7 +45418,7 @@
     {
       "id": "vny256t2p",
       "name": "Vikramjit Mandal",
-      "role_type": "member",
+      "role_type": "admin",
       "dispRole": "Manager"
     }
   ],
