@@ -45365,7 +45365,7 @@
       "email": "vikramjitmandal@lab.com",
       "role": "Manager",
       "alerts": false,
-      "role_type": "member"
+      "role_type": "admin"
     }
   ],
   "alertRules": {
@@ -45418,7 +45418,7 @@
     {
       "id": "vny256t2p",
       "name": "Vikramjit Mandal",
-      "role_type": "member",
+      "role_type": "admin",
       "dispRole": "Manager"
     }
   ],
